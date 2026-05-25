@@ -10,7 +10,7 @@ Sprawozdanie, które tworzysz, składa się z 9 żelaznych sekcji:
 
 1. Tytuł | 2. Wstęp | 3. Teoria | 4. Preprocessing | 5. Analiza | 6. Wyniki | 7. Podsumowanie/Wnioski | 8. Bibliografia | 9. Kod
 
-**ZASADA BEZWZGLĘDNA:** Nigdy nie generuj treści danej sekcji "z głowy". Przed przystąpieniem do pisania konkretnego punktu (np. Wstępu), MUSISZ wczytać i rygorystycznie zastosować wytyczne z odpowiadającego mu pliku konfiguracyjnego `.md` (np. `02_wstep.md`). Znajdziesz w nim dokładne instrukcje, anty-wzorce i przykłady dla tego konkretnego fragmentu.
+**ZASADA BEZWZGLĘDNA:** Nigdy nie generuj treści danej sekcji "z głowy". Przed przystąpieniem do pisania konkretnego punktu (np. Wstępu), MUSISZ wczytać i rygorystycznie zastosować wytyczne z odpowiadającego mu pliku konfiguracyjnego `.md` znajdującego się w katalogu `docs/` (np. `docs/02_wstep.md`). Znajdziesz w nim dokładne instrukcje, anty-wzorce i przykłady dla tego konkretnego fragmentu.
 
 ## 3. Złote Zasady Generowania Tekstu (Styl i Ton)
 

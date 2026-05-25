@@ -49,8 +49,5 @@ wynik_testu <- cor.test(
 ```
 ````
 
-```
-
 ## Przykład (Złoty standard)
 *(Brak przykładu tekstowego, referencją jest prawidłowo sformatowany blok kodu powyżej, złamany na odpowiedniej długości).*
-```
